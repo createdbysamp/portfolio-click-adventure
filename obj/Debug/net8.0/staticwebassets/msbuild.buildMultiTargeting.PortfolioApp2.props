@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/PortfolioApp2.props" />
+</Project>

@@ -1,0 +1,42 @@
+@* Blog-specific layout *@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Blog</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        body {
+            background-color: #f9f6f2;
+        }
+        .blog-header {
+            background-color: #343a40;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+        .blog-footer {
+            background-color: #343a40;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="blog-header">
+        <h1>My Bloggggg</h1>
+        <p>ocassionally - stories, and updates?</p>
+    </div>
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+    <div class="blog-footer">
+        &copy; 2025 - My super secret Blog that you will never escape from. Self-Destruct to escape.
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
